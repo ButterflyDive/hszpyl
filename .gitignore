@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# macOS
+.DS_Store
+
+# Local build & runtime state
+globe-switcher
+.original_fn_usage_type
